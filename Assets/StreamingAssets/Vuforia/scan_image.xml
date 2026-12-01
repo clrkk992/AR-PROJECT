@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="SkeletalSystem" size="15.000000 19.426752" />
+    <ImageTarget name="CirculatorySystem" size="20.000000 44.301075" />
+  </Tracking>
+</QCARConfig>
